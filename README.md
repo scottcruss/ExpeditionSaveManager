@@ -1,13 +1,21 @@
 # The new Peak v3 crossplay update:
 
 *Expedition Save Manager 2:
-- Beta release of support for TrueFinalAscent mod added!
 - Now version 2 for full support of Peak v3 crossplay.
-- New saves and loads fully functional.
-- Pre Peak v3 crossplay saves and load fully functional with closest Biome match.
-- "Airport Kiosk load" mode now fully functional again.
+- New in game Swap players and player items feature added.
+- New swap Biome variants while loading saved run.
+- New Run timer display added.
 - Usage Stats added.
 
+TrueFinalAscent mod
+- Full of support for TrueFinalAscent mod added!
+- Directly save and load all TFA runs.
+- Full support of Apocalypse mod saving and restoring for regular Peak and TFA runs.
+- Daily Runs: save and restore at any time.
+    Practice Daily Runs at any time once saved.
+    Daily Runs do not expire.
+    (Leaderboard not supported)
+  
 *Timeout (Multiplayer pause) works perfectly for all Biomes!
 
 ***
@@ -60,9 +68,9 @@ Also includes a Timeout feature! (aka Multiplayer Pause)
 # Expeditions Listing
 Expeditions are grouped saved files.
 
-<img width="800" alt="Image" src="https://github.com/user-attachments/assets/e4c12b3f-2dca-46e1-8063-0b34a405d5fc" />
+<img width="800" alt="Expedition to load 2026-12-01 141717" src="https://github.com/user-attachments/assets/e603b26e-4984-40f9-adef-2228a62c2c9a" />
 
-A new Expedition is created automatically when the first save occurs upon hosting a new game. All new saves will be saved to the Expedition when an Expedition is loaded or created. A new Expedition can be created at any time by starting a new game at the Kiosk from the Airport.
+A new Expedition is created automatically when the first save occurs upon hosting a new game. All new saves will be saved to the Expedition when an Peak run is loaded or created. A new Expedition can be created at any time by starting a new game at the Kiosk from the Airport.
 
 <img width="48" align="left" alt="Image" src="https://github.com/user-attachments/assets/6487da04-7e4f-4e69-b524-3074fe3106db" />
 Right clicking an Expedition or clicking purple crayon allows adding a note to an Expedition.
@@ -78,15 +86,14 @@ Clicking the Trashcan on the left deletes the entire Expedition including all sa
 
 # Saved Games
 
-<img width="800" alt="Image" src="https://github.com/user-attachments/assets/105db60c-75b9-421e-8ba3-3afa16c07a7b" />
+<img width="800" alt="save run to load 2026-12-01" src="https://github.com/user-attachments/assets/8f9832e7-5cfe-41d1-9e16-7978202759fe" />
 
 There are 2 loading methods (Settings option). Fast Load (default) and Airport Kiosk mode. Airport Kiosk mode is a complete slower load that resets everything including luggage and Scout Statue Altar. Fast Load does not reset luggage or Scout Statue but is an incredibly faster load.  
-Do not open any luggage during Fast Load until all players have loaded or the luggage might not be accessible after all players sync.
+Do not open any luggage during Fast Load until all players have connected or the luggage might not be accessible after all players sync.
 
 New Added option for Host to select Biome when loading an old unsupported Biome group. Feature enabled in Load Settings. Changing Replacement Level Picked Automatically to Host Picks Replacement Level from List.
 
-<img width="400" alt="Image" src="https://github.com/user-attachments/assets/3e089b21-7d95-4379-bfee-2778e47e143e" />
-
+<img width="400" alt="select biomes to load" src="https://github.com/user-attachments/assets/8168f8f0-9026-45d7-a23e-8c17b896b59b" />
 
 New added popup notifications when loading saved files.
 <img width="800" alt="Image" src="https://github.com/user-attachments/assets/51994ca9-9c47-42c1-8f22-a466ea5c6cba" />
@@ -97,6 +104,9 @@ New added popup shows the players saved in the Expedition and if any players are
 
 
 Return to Airport button to take all players back to Airport.
+
+New option added to swap out any Biome Variants when loading a saved run.
+<img width="400" alt="select variant to load" src="https://github.com/user-attachments/assets/30a72e1a-18c0-49f7-b836-d83868593474" />
 
 Correction feature button allows correcting game items offset that can occur on only older versions of Peak saves after a major Peak update. aka Apples or Coconuts floating in the air. When enabled this will fix all out of alignment objects. It does not impact new saved files. Correction should not need to be disabled at any time but added as a safe guard. It does not slow down the loading of saved games. This should allow pre update saves to continue to work until the peak is reached!
 
@@ -111,17 +121,22 @@ All save files are stored in json.
 # TrueFinalAscent mod support added.
 <img width="128" height="128" alt="truefinalascent-icon" src="https://github.com/user-attachments/assets/13a73161-06d9-44fc-87d7-1b8c3efa9cc5" />
 
-Beta release of support for TrueFinalAscent mod added. 
+Full support for TrueFinalAscent mod added.
 
 TFA mod detection enabled.
 
-Ability to save and load TFA runs.
+Ability to save and load all TFA runs.
+Load all TFA saves directly from the Airport or switch between saved runs without having to return to the Airport.
 
-Apocalypse mode supported for standard Peak runs. Including loading a prior save with Apocalypse mod enabled or disabled.
+Apocalypse mode fully supported including for standard Peak runs. 
+Saved runs can be overwritten at load to enable and disable Apocalypse.
+All Apocalypse items and weather conditions saved and restored.
 
 Timeout support added for TFA runs including Apocalypse with cycle timing restored and clock cycles restored.
 
-Daily runs not supported for Leaderboard.
+Daily runs not supported for Leaderboard. 
+Once saved, Daily runs can be replayed and do not expire.
+Timeout supported and does not affect run timer.
 
 ***
 # Timeout (aka Multiplayer Pause)
