@@ -1,22 +1,25 @@
-# The new Peak v3 crossplay update:
+# The new Peak v3.2.0 update:
 
 *Expedition Save Manager 2:
-- Now version 2 for full support of Peak v3 crossplay.
+- Updated to support Peak v3.2.0 Biome/Variant levels.
+- Enhanced matching for Biome/Variants.
+
+- Full support of Peak v3 crossplay.
 - New in game Swap players and player items feature added.
 - New swap Biome variants while loading saved run.
 - New Run timer display added.
 - Usage Stats added.
 
-TrueFinalAscent mod
+*TrueFinalAscent mod
 - Full of support for TrueFinalAscent mod added!
 - Directly save and load all TFA runs.
 - Full support of Apocalypse mod saving and restoring for regular Peak and TFA runs.
-- Daily Runs: save and restore at any time.
-    Practice Daily Runs at any time once saved.
+- Daily Runs: save at any time.
+    Practice Daily Runs at any time once saved. (Leaderboard not supported)
     Daily Runs do not expire.
-    (Leaderboard not supported)
   
 *Timeout (Multiplayer pause) works perfectly for all Biomes!
+- Timeout is disabled during TFA Daily Runs automatically.
 
 ***
 
@@ -91,9 +94,9 @@ Clicking the Trashcan on the left deletes the entire Expedition including all sa
 There are 2 loading methods (Settings option). Fast Load (default) and Airport Kiosk mode. Airport Kiosk mode is a complete slower load that resets everything including luggage and Scout Statue Altar. Fast Load does not reset luggage or Scout Statue but is an incredibly faster load.  
 Do not open any luggage during Fast Load until all players have connected or the luggage might not be accessible after all players sync.
 
-New Added option for Host to select Biome when loading an old unsupported Biome group. Feature enabled in Load Settings. Changing Replacement Level Picked Automatically to Host Picks Replacement Level from List.
+Option for Host to select Biome/Variant when loading an old unsupported Biome group. Feature enabled in Load Settings. Changing Replacement Level Picked Automatically to Host Picks Replacement Level from List. Enhanced for better Variant matching.
 
-<img width="400" alt="select biomes to load" src="https://github.com/user-attachments/assets/8168f8f0-9026-45d7-a23e-8c17b896b59b" />
+<img width="400" alt="Screenshot 2026-12-20 113912" src="https://github.com/user-attachments/assets/65a5bae7-86d0-4cce-9f2c-682d889b6a5f" />
 
 New added popup notifications when loading saved files.
 <img width="800" alt="Image" src="https://github.com/user-attachments/assets/51994ca9-9c47-42c1-8f22-a466ea5c6cba" />
@@ -106,7 +109,9 @@ New added popup shows the players saved in the Expedition and if any players are
 Return to Airport button to take all players back to Airport.
 
 New option added to swap out any Biome Variants when loading a saved run.
-<img width="400" alt="select variant to load" src="https://github.com/user-attachments/assets/30a72e1a-18c0-49f7-b836-d83868593474" />
+Right click on any save or click the Biome icon to select a new Biome/Variant.
+
+<img width="400" alt="Screenshot 2026-12-20 124341" src="https://github.com/user-attachments/assets/a7282541-8786-44ca-81f7-67bc9b505561" />
 
 Correction feature button allows correcting game items offset that can occur on only older versions of Peak saves after a major Peak update. aka Apples or Coconuts floating in the air. When enabled this will fix all out of alignment objects. It does not impact new saved files. Correction should not need to be disabled at any time but added as a safe guard. It does not slow down the loading of saved games. This should allow pre update saves to continue to work until the peak is reached!
 
@@ -133,10 +138,11 @@ Saved runs can be overwritten at load to enable and disable Apocalypse.
 All Apocalypse items and weather conditions saved and restored.
 
 Timeout support added for TFA runs including Apocalypse with cycle timing restored and clock cycles restored.
+Timeout is not supported and disabled automatically during Daily Runs.
 
-Daily runs not supported for Leaderboard. 
-Once saved, Daily runs can be replayed and do not expire.
-Timeout supported and does not affect run timer.
+Daily Runs can be saved at any time.
+Once saved, Daily runs can be replayed and do not expire. (Not supported for Leaderboard)
+Timeout is not supported during Daily Runs and disabled automatically.
 
 ***
 # Timeout (aka Multiplayer Pause)
